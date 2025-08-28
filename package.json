@@ -1,0 +1,30 @@
+{
+  "name": "centscape-wishlist-app",
+  "version": "1.0.0",
+  "description": "Full-stack wishlist app with URL preview functionality and deep linking support",
+  "private": true,
+  "main": "App.js",
+  "workspaces": [
+    "app",
+    "server"
+  ],
+  "scripts": {
+    "verify": "pnpm run --recursive verify",
+    "dev:all": "concurrently \"pnpm run --filter server dev\" \"pnpm run --filter app start\"",
+    "test:all": "pnpm run --recursive test",
+    "build:all": "pnpm run --recursive build",
+    "lint:all": "pnpm run --recursive lint",
+    "format:all": "pnpm run --recursive format",
+    "clean:all": "pnpm run --recursive clean"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "concurrently": "^8.2.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}
